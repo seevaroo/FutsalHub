@@ -102,8 +102,8 @@ Pastikan perangkat Anda sudah terpasang:
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=futsalhub
-   DB_USERNAME=root
+   DB_DATABASE=
+   DB_USERNAME=
    DB_PASSWORD=
    ```
 
