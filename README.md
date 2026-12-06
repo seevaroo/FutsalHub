@@ -24,7 +24,7 @@ Platform web modern untuk otomatisasi pemesanan lapangan futsal secara *real-tim
 
 ## ✨ Fitur Utama Sistem
 
-### 👤 Modul Customer (Penyewa Lapangan)
+### 👤 Modul Customer
 1. **Cek Jadwal & Ketersediaan Lapangan secara Real-Time**  
    Menampilkan status ketersediaan slot jam operasional lapangan secara langsung berdasarkan tanggal dan jenis lapangan yang dipilih. Sistem otomatis menonaktifkan tanggal masa lalu serta slot jam yang sudah melewati waktu berjalan (zona waktu `Asia/Jakarta`).
 2. **Validasi Anti-Bentrok Jadwal (*Slot Overlap Validation*)**  
