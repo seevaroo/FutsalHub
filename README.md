@@ -135,7 +135,7 @@ Pastikan perangkat Anda sudah terpasang:
 
 ---
 
-## 🔐 Akun Demo (Hasil Seeder)
+## 🔐 Akun Demo
 
 Setelah menjalankan `php artisan migrate --seed`, Anda dapat langsung menguji aplikasi menggunakan akun berikut:
 
