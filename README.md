@@ -16,7 +16,7 @@ Platform web modern untuk otomatisasi pemesanan lapangan futsal secara *real-tim
 
 ---
 
-## 📋 Deskripsi Umum
+## 📋 Deskripsi 
 
 **FutsalHub** dibangun untuk menggantikan pencatatan reservasi manual menjadi sistem terintegrasi yang cepat, akurat, dan transparan bagi penyewa (*Customer*) maupun pengelola arena (*Administrator*). Sistem ini menangani siklus pemesanan dari pemilihan jenis lantai lapangan, pengecekan slot jam operasional secara *real-time*, penguncian transaksi untuk mencegah bentrok jadwal, verifikasi pembayaran, hingga pelaporan keuangan siap cetak.
 
