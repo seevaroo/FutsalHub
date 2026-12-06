@@ -146,7 +146,7 @@ Setelah menjalankan `php artisan migrate --seed`, Anda dapat langsung menguji ap
 
 ---
 
-## 👨‍💻 Informasi Pengembang (Author)
+## 👨‍💻 Informasi Pengembang
 
 - **Nama:** Alvaro Raka Pratama
 - **Kompetensi Keahlian:** Rekayasa Perangkat Lunak (RPL)
