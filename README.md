@@ -37,7 +37,7 @@ Platform web modern untuk otomatisasi pemesanan lapangan futsal secara *real-tim
 5. **Autentikasi & Manajemen Akun (+62 WhatsApp)**  
    Registrasi akun dengan standardisasi otomatis nomor WhatsApp format `+62`, pembaruan profil dan foto avatar, serta dukungan notifikasi *Dynamic Island*.
 
-### 🛡️ Modul Administrator (Pengelola Arena)
+### 🛡️ Modul Administrator
 1. **Panel Manajemen Jadwal & Data Lapangan**  
    Pengelolaan penuh (*CRUD*) data lapangan mencakup tipe lantai (*Vinyl*, *Rumput Sintetis*, *Interlock*), tarif sewa per jam, deskripsi fasilitas, gambar lapangan, serta status operasional (*Tersedia* / *Maintenance*).
 2. **Verifikasi Reservasi & Pembayaran Dua Arah**  
